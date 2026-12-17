@@ -26,6 +26,7 @@ Open data from these projects, published under CC BY 4.0:
 ## Editing the page
 
 - The featured band at the top is AI Alternative. Its numbers and newest-models list are read live from `https://aialternative.dev/api/stats.json`; if that request fails the blocks stay hidden. `aialternative.png` is the screenshot (refresh it with headless Chrome when the site's look changes); the share-preview image (`og:image`) is served from aialternative.dev.
+- qmetrics.net is the wide card under the featured band (`website-card wide qm`): stats, `qmetrics.png` screenshot (headless Chrome 1200x1000, cropped to the top 630 px so the cookie banner is out of frame), and a "From the data" strip from the agent-files dataset. Its numbers are static: copy them from the live qmetrics.net home and categories pages and the dataset when refreshing, never round up.
 - Each other site is one `.website-card` block in `index.html`. Use `website-card wide` for a full-width card.
 - Cards are numbered by position (`:nth-child(n)`) for the animation delay and the accent colour. When you add or move a card, update those rules so every card keeps its own colour. Keep the small cards in multiples of three so the grid rows stay even.
 - Numbers on a card (project counts, athletes, tracks) should come from the site's own data. Do not round up or estimate.
