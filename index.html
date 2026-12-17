@@ -3,8 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <title>Portfolio Websites</title>
-  <meta name="description" content="Portfolio of web platforms: qmetrics.net, BJJMetrics, Pro Judo, Sheerio Fan, The Gable Era, Coney Island Queen, and Grappler Blog">
+  <meta name="description" content="Portfolio of web platforms: AI Alternative, qmetrics.net, BJJMetrics, Pro Judo, Sheerio Fan, The Gable Era, Coney Island Queen, and Grappler Blog">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio Websites: AI Alternative, qmetrics.net, BJJMetrics and more">
+  <meta property="og:description" content="Data-driven platforms: an AI model directory with sourced benchmarks and prices, an open-source software directory, and combat-sports data.">
+  <meta property="og:image" content="https://aialternative.dev/static/portfolio-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aialternative.dev/static/portfolio-preview.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CollectionPage","name":"Portfolio Websites",
+   "hasPart":[
+    {"@type":"WebSite","name":"AI Alternative","url":"https://aialternative.dev","description":"Directory of open and closed AI models with sourced benchmarks and prices."},
+    {"@type":"WebSite","name":"qmetrics.net","url":"https://qmetrics.net","description":"Directory of open-source alternatives to commercial software."},
+    {"@type":"WebSite","name":"BJJMetrics","url":"https://www.bjjmetrics.com"},
+    {"@type":"WebSite","name":"Pro Judo","url":"https://projudo.xyz"},
+    {"@type":"Dataset","name":"Open-weight AI model releases, 2026","url":"https://doi.org/10.5281/zenodo.25331307","license":"https://creativecommons.org/licenses/by/4.0/"}
+   ]}
+  </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJLTLL192Y"></script>
@@ -382,6 +398,33 @@
       .website-card.wide .card-header { margin-bottom: 1.5rem; }
     }
 
+
+    /* Featured project band */
+    .featured {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center;
+      background: linear-gradient(135deg, #14232b 0%, #1a1a1a 60%);
+      border: 1px solid #22d3ee55; border-radius: 16px; padding: 2.5rem; margin-bottom: 3rem;
+      box-shadow: 0 0 40px rgba(34, 211, 238, 0.12);
+    }
+    .featured .tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #22d3ee; font-weight: 600; margin-bottom: 0.6rem; }
+    .featured h2 { font-size: 2.2rem; color: #fff; line-height: 1.2; margin-bottom: 0.8rem; }
+    .featured p { color: #aab; margin-bottom: 1.2rem; }
+    .featured .shot { display: block; border-radius: 10px; border: 1px solid #2a3a44; overflow: hidden; }
+    .featured .shot img { display: block; width: 100%; height: auto; }
+    .featured .cta { display: inline-block; padding: 0.8rem 1.6rem; background: #22d3ee; color: #05252c; font-weight: 700; border-radius: 8px; text-decoration: none; }
+    .featured .cta:hover { background: #0fb5d0; }
+    .stats { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; margin: 0 0 1.2rem; padding: 0; list-style: none; }
+    .stats li { color: #99a; font-size: 0.9rem; }
+    .stats b { color: #fff; font-size: 1.15rem; margin-right: 0.3rem; }
+    .newest { margin: 0 0 1.4rem; }
+    .newest h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #778; margin-bottom: 0.4rem; }
+    .newest ul { list-style: none; padding: 0; }
+    .newest li { padding: 0.25rem 0; font-size: 0.92rem; color: #889; }
+    .newest a { color: #e5e5e5; text-decoration: none; border-bottom: 1px dotted #22d3ee88; }
+    .newest a:hover { color: #22d3ee; }
+    @media (max-width: 768px) { .featured { grid-template-columns: 1fr; padding: 1.6rem; } .featured h2 { font-size: 1.7rem; } }
+
     footer {
       text-align: center;
       padding: 2rem 0;
@@ -458,6 +501,21 @@
       <p class="subtitle">Outstanding data-driven platforms</p>
     </header>
 
+    <section class="featured" id="featured">
+      <div>
+        <div class="tag">Latest project</div>
+        <h2>AI Alternative: find a cheaper AI model that is just as good at your job</h2>
+        <p>Language, embedding, speech and video models compared on independent benchmarks, with every price taken from the maker. A price we cannot source stays blank.</p>
+        <ul class="stats" id="ai-stats" hidden></ul>
+        <div class="newest" id="ai-newest" hidden><h3>Newest models</h3><ul></ul></div>
+        <p style="font-size:0.88rem">Also: <a href="https://github.com/pavelfedorov1/open-weights-2026" target="_blank" rel="noopener" style="color:#22d3ee">open dataset of 2026 open-weight model releases</a> (CC BY 4.0).</p>
+        <a class="cta" href="https://aialternative.dev" target="_blank" rel="me noopener">Explore AI Alternative</a>
+      </div>
+      <a class="shot" href="https://aialternative.dev" target="_blank" rel="me noopener" aria-label="AI Alternative home page">
+        <img src="aialternative.png" alt="AI Alternative home page: find a cheaper AI model that is just as good at your job" width="1200" height="630" loading="lazy">
+      </a>
+    </section>
+
     <div class="websites-grid">
 
       <!-- qmetrics.net -->
@@ -477,7 +535,7 @@
             <li>Side-by-side project comparisons</li>
             <li>License, self-hosting & activity at a glance</li>
           </ul>
-          <a href="https://qmetrics.net" target="_blank" rel="noopener" class="visit-link">Visit qmetrics.net</a>
+          <a href="https://qmetrics.net" target="_blank" rel="me noopener" class="visit-link">Visit qmetrics.net</a>
         </div>
       </div>
 
@@ -515,7 +573,7 @@
           <li>Performance tracking</li>
           <li>Unique Video Library</li>
         </ul>
-        <a href="https://www.bjjmetrics.com" target="_blank" rel="noopener" class="visit-link">Visit BJJMetrics</a>
+        <a href="https://www.bjjmetrics.com" target="_blank" rel="me noopener" class="visit-link">Visit BJJMetrics</a>
       </div>
 
       <!-- Pro Judo -->
@@ -535,7 +593,7 @@
           <li>Global & country leaderboards</li>
           <li>Detailed fighter statistics</li>
         </ul>
-        <a href="https://projudo.xyz" target="_blank" rel="noopener" class="visit-link">Visit Pro Judo</a>
+        <a href="https://projudo.xyz" target="_blank" rel="me noopener" class="visit-link">Visit Pro Judo</a>
       </div>
 
       <!-- Sheerio Fan -->
@@ -697,6 +755,7 @@
 
     animate();
 
+
     // Dynamic year
     document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -760,6 +819,25 @@
         this.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0) scale(1)';
       });
     });
+  </script>
+  <script>
+    // Live numbers from aialternative.dev (public JSON). If the fetch fails the blocks stay hidden: never show stale or guessed figures.
+    fetch('https://aialternative.dev/api/stats.json').then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+      const n = v => Number(v).toLocaleString('en-US');
+      const stats = document.getElementById('ai-stats');
+      [[d.models, 'models'], [d.open_weights, 'open-weight'], [d.with_prices, 'with prices'], [d.benchmark_results, 'benchmark results']].forEach(([v, label]) => {
+        const li = document.createElement('li'), b = document.createElement('b');
+        b.textContent = n(v); li.appendChild(b); li.appendChild(document.createTextNode(label)); stats.appendChild(li);
+      });
+      stats.hidden = false;
+      const box = document.getElementById('ai-newest'), ul = box.querySelector('ul');
+      (d.newest || []).forEach(m => {
+        const li = document.createElement('li'), a = document.createElement('a');
+        a.href = m.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = m.name;
+        li.appendChild(a); li.appendChild(document.createTextNode(' · ' + m.maker + ' · ' + m.released)); ul.appendChild(li);
+      });
+      if (ul.children.length) box.hidden = false;
+    }).catch(() => {});
   </script>
 </body>
 </html>
